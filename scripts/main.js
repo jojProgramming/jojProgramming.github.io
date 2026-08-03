@@ -1,45 +1,56 @@
 
 let mybutton = document.getElementById("toTopButton");
-let TopHeader = document.getElementById("pagetitle");
-let TopHeaderText = "Student. Designer. Developer.";
-let Mode = 1;
+let TopHeader = document.getElementById("name");
+let TopHeaderTextAdditions = ["Programming", "Photography", "Design"];
+let Current = "Programming";
+let Mode = 0;
+let DoReverse = false;
 
 // Top header
-function TypingEffect(){
-	if (Mode === 1) {
-		var tempString = "";
-		for (var i = 0; i < TopHeader.innerHTML.length - 1; i++) {
-			tempString += TopHeader.innerHTML[i];
-		}
-		TopHeader.innerHTML = tempString;
-
-		if (TopHeader.innerHTML === "")
-		{
-			Mode = 0;
-			setTimeout(TypingEffect, 1500);
-			return;
-		}
+function TypingEffectController(){
+	if (Current === "Programming"){
+		TopHeader.style.color = "#8a00b4";
+	}
+	
+	if (DoReverse){
+		DoReverse = false;
+		Mode = (Mode + 1) % TopHeaderTextAdditions.length;
+		setTimeout(TypingEffectAdd, 900);
 	}
 	else {
-		var tempString = "";
-		for (var i = 0; i < TopHeader.innerHTML.length + 1; i++) {
-			tempString += TopHeaderText[i];
-		}
-		TopHeader.innerHTML = tempString;
-		if (TopHeader.innerHTML === TopHeaderText) {
-			Mode = 1;
-			setTimeout(TypingEffect, 1500);
-			return;
-		}
+		DoReverse = true;
+		setTimeout(TypingEffectRem, 900);
 	}
-
-	setTimeout(TypingEffect, 50);
-}
-if (window.innerWidth >= 1000 ){
-	TypingEffect();
 }
 
+if (window.innerWidth >= 0 ){
+	TypingEffectController();
+}
 
+function TypingEffectAdd(){
+	Current = Current + TopHeaderTextAdditions[Mode][Current.length];
+	TopHeader.innerHTML = "JOJ" + Current;
+	
+	if (TopHeaderTextAdditions.includes(Current)){
+		setTimeout(TypingEffectController, 100);
+	}
+	else {
+		setTimeout(TypingEffectAdd, 100);
+	}
+}
+
+function TypingEffectRem(){
+	TopHeader.style.color = "#20002a";
+	
+	Current = Current.slice(0, -1);
+	TopHeader.innerHTML = "JOJ" + Current;
+	if (Current.length > 0){
+		setTimeout(TypingEffectRem, 100);
+	}
+	else {
+		setTimeout(TypingEffectController, 100);
+	}
+}
 
 // Buttons
 function jump(myVal){

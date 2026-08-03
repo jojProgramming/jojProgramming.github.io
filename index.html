@@ -1,7 +1,7 @@
 
 <!DOCTYPE html>
 
-<html lang="en">
+<html lang="en" xmlns="http://www.w3.org/1999/html">
 	<head>
 		<link rel="stylesheet" href="Stylesheet.css">
 		<title>About Jamie</title>
@@ -19,51 +19,75 @@
 	</head>
 	<body style="width: 100%;">
 	<div>
-		<div style="width: auto; margin-top: 5%; margin-bottom: 5%; flex: 1;">
-			<div class="flex-container">
-				<div class = "flex-child">
-					<img src="images/Icon.png" class= "icon" alt="Purple Ball Icon">
-				</div>
-			</div>
-
-			<h1 style="margin-top: 2%; margin-bottom: 0%; min-height: 100px " class="monospace" id="pagetitle">
-				Student. Designer. Developer.
-			</h1>
-
+		<nav>
+			<a href="index.html">
+				<img src="images/shield-logo.svg" class="headerIcon"
+				     alt="Site Logo of a Shield filled with circuitry and a representation of paper tape."/>
+			</a>
+		</nav>
+		
+		<div class="pad">
+			<h1 class="monospace" id="name">JOJProgramming</h1>
+			<h2 class="monospace"> Student, Designer, Developer.</h2>
+			<p class="monospace">I'm currently studying at the University of Sussex, in the sunny Southeast of
+			Britain.<br> Click on any of the topics below to learn more.</p>
+		</div>
+		
+		<div class="article-container" style="margin-top: 5vh; margin-left: 3%; margin-right: 3%;">
 			<div>
-				<h2 class="monospace">
-					Studying Computer Science in <br>
-					the Sunny South East of Britain.
-				</h2>
-				<h3 class="monospace">
-					Interested? <a style="font-size: 100%; color: rebeccapurple" class="monospace" href="careers.html" >Let's talk jobs.</a>
-				</h3>
-
-				<h4 class="monospace">
-					I've developed applications using the C# .NET Avalonia Stack. You can see my most recent major project <a style="font-size: medium; color: rebeccapurple" class="monospace" href="collegeplanner.html">here</a>.
-					<br>I'm also interested in photography and design. You can get a peek <a style="font-size: medium; color: rebeccapurple" class="monospace" href="artprojects.html">here</a>.
-				</h4>
+				<a href="collegeplanner.html">
+					<article>
+						<img src="images/interfacedark.png"/>
+						<div class="article-text">
+							<h2>College Planner</h2>
+							<p>An attractive task scheduling program for students, made for my A-Level project.</p>
+							<p>Developed with C# and AvaloniaUI</p>
+						</div>
+					</article>
+				</a>
+			</div>
+			
+			<div>
+				<a href="careers.html">
+					<article>
+						<img src="images/fountainpen.jpg"/>
+						<div class="article-text">
+							<h2>Employability</h2>
+							<p>Learn more about the skills I've developed in the workplace.</p>
+						</div>
+					</article>
+				</a>
+			</div>
+			<div>
+				<a href="artprojects.html">
+					<article>
+						<img src="images/photosample1.png"/>
+						<div class="article-text">
+							<h2>Art & Design</h2>
+							<p>From photography to graphic design, I've developed the skills I need to tell my story
+								.</p>
+						</div>
+					</article>
+				</a>
 			</div>
 		</div>
 
 			<!-- MORE STUFF GOES HERE-->
 
 		<footer>
-			<footer>
-				<div class = "flex-container">
-					<div class = "flex-child">
-						<h4 class="monospace">
-							Website (C) Jamie
-						</h4>
-					</div>
-
-					<div class = "flex-child">
-						<h4 class="monospace">
-							All rights reserved
-						</h4>
-					</div>
+			<div class = "flex-container">
+				<div class = "flex-child">
+					<h4 class="monospace">
+						Website and Content (C) JOJProgramming
+					</h4>
 				</div>
-			</footer>
+
+				<div class = "flex-child">
+					<h4 class="monospace">
+						All rights reserved
+					</h4>
+				</div>
+			</div>
 		</footer>
 	</div>
 	<!--
