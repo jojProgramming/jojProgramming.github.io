@@ -43,6 +43,16 @@ article:focus, article:hover {
   background: #ebd8f0;
 }
 
+section
+{
+  width: 100%;
+  height: 100%;
+  border-radius: 10px;
+  padding-bottom: 10px;
+
+  background-color: #f0f0f0;
+}
+
 .article-container {
   display: grid;
   column-gap: 10px;
@@ -64,7 +74,7 @@ article:focus, article:hover {
   margin: 20px;
 }
 
-article img{
+article img, section img{
   object-fit: cover;
   width: 100%;
   height: 30vh;
@@ -96,9 +106,11 @@ p {
 
 
 a {
-  color: inherit; /* blue colors for links too */
+  color: inherit;
   text-decoration: inherit; /* no underline */
-  font-size: larger;
+}
+p a {
+  color: #8a00b4; 
 }
 
 nav {
@@ -141,13 +153,23 @@ footer {
   font-size: 120%;
 }
 
+@keyframes securityAnimation {
+  0% {color: #000000;}
+  50% {color: #ff0000;}
+  100% {color: #000000;}
+}
+
+#security-animate
+{
+  animation: securityAnimation 2s infinite;
+}
 
 /* Other Formating */
 
 .buttonTemplate {
   background-color:#20002a;
   border-color: #f5d3ff;
-  border-width:auto;
+  border-width: auto;
   border-radius: 10px 10px;
   padding:2%;
 
