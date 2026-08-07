@@ -53,10 +53,17 @@ section
   background-color: #f0f0f0;
 }
 
+h3 {
+  font-size: x-large;
+}
+
 .article-container {
   display: grid;
   column-gap: 10px;
   row-gap: 10px;
+  margin-left: 3%; 
+  margin-right: 3%;
+  margin-bottom: 5vh;
   
   @media (min-width : 1024px){
     grid-template-columns: 1fr 1fr 1fr;
@@ -72,6 +79,11 @@ section
 
 .article-text{
   margin: 20px;
+}
+
+.topdetails
+{
+  margin-bottom: 5vh;
 }
 
 article img, section img{
@@ -169,7 +181,6 @@ footer {
 .buttonTemplate {
   background-color:#20002a;
   border-color: #f5d3ff;
-  border-width: auto;
   border-radius: 10px 10px;
   padding:2%;
 
@@ -183,7 +194,6 @@ footer {
 .buttonTemplateSmaller {
   background-color:#20002a;
   border-color: #20002a;
-  border-width:auto;
   border-radius: 50% 50%;
   padding:0.2%;
 
@@ -201,7 +211,6 @@ footer {
 .buttonTemplateLighter {
   background-color:#066aab;
   border-color: #EBF2F9;
-  border-width:auto;
   border-radius: 10px 10px;
   padding:1%;
 
@@ -440,6 +449,10 @@ div.centerBlueGradWide:hover {
 
 .left{
     text-align: left;
+}
+
+h2.left {
+  margin-left: 3%;
 }
 
 .right{
