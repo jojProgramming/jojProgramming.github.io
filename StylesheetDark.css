@@ -1,5 +1,8 @@
 
-/* Page Formating */
+/* LEGACY CODE todo: remove reliance on this stylesheet
+ * Use on existing pages only
+ * Use Stylesheet.css for new pages only
+ */
 
 html {
   scroll-behavior: smooth;
