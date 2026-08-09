@@ -83,7 +83,10 @@ h3 {
 
 .topdetails
 {
-  margin-bottom: 5vh;
+  margin-bottom: 3vh;
+  @media (max-width: 1000px){
+    margin-bottom: 5vh;
+  }
 }
 
 article img, section img{
@@ -177,6 +180,10 @@ footer {
 }
 
 /* Other Formating */
+
+.flex-child {
+  flex: 1;
+}
 
 .buttonTemplate {
   background-color:#20002a;
@@ -276,11 +283,7 @@ footer {
 
   .icon{
     max-width: 30%;
-  }
-
-  .flex-child {
-    margin-left:0%;
-  }  
+  } 
 
   .flex-container-small {
     flex-direction: column;
@@ -312,15 +315,6 @@ footer {
   width: 80%;
   margin:auto;
 }
-
-.flex-child {
-  margin-left:1%;
-  justify-content: left;
-  flex:1;
-  flex-grow: 1;
-  padding:1%;
-  width:100%;
-}  
 
 div.centerBlue {
   background-color: #20002a;
@@ -453,6 +447,10 @@ div.centerBlueGradWide:hover {
 
 h2.left {
   margin-left: 3%;
+  
+  @media (max-width: 1000px){
+    margin-top: 5vh;
+  }
 }
 
 .right{
